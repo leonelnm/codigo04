@@ -1,0 +1,23 @@
+{
+  "title": "Código 04",
+  "projects": [
+    {
+      "name": "Taska",
+      "description": "Gestión de tareas",
+      "url": "https://taska.codigo04.com",
+      "favicon": {
+        "src": "https://taska.codigo04.com/favicon.svg",
+        "type": "image/svg+xml"
+      }
+    },
+    {
+      "name": "NexusPay",
+      "description": "Gestiona tus suscripciones y pagos recurrentes",
+      "url": "https://nexuspay.codigo04.com/",
+      "favicon": {
+        "src": "https://nexuspay.codigo04.com/img/nexuspay.webp",
+        "type": "image/webp"
+      }
+    }
+  ]
+}
